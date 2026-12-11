@@ -1,8 +1,0 @@
-[
-  {"name": "Procunier", "type": "Civilian", "dps": 15.0},
-  {"name": "Liberty", "type": "Tech Pistol", "dps": 20.0},
-  {"name": "Overture", "type": "Power Rifle", "dps": 45.0},
-  {"name": "SAA", "type": "Smart Pistol", "dps": 35.0},
-  {"name": "Sower of Destruction", "type": "Tech Pistol", "dps": 40.0},
-  {"name": "Devistan", "type": "Power Sniper", "dps": 50.0}
-]
