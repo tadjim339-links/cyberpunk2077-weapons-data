@@ -1,0 +1,6 @@
+[
+  {"name": "Kiroshi Optics", "slot": "Eyes", "tier": "4", "effect": "Hacking ability"},
+  {"name": "Fortune Glasses", "slot": "Eyes", "tier": "3", "effect": "Weakpoint damage"},
+  {"name": "Cooling Vat", "slot": "Hands", "tier": "4", "effect": "Tech capacity"},
+  {"name": "Grafted Skin", "slot": "Skin", "tier": "4", "effect": "Damage reduction"}
+]
