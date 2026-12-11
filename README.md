@@ -1,28 +1,16 @@
 # Cyberpunk 2077 — Weapons & Cyberware Data
 
-JSON/CSV data tables for Cyberpunk 2077 2.0 and Phantom Liberty: iconic weapons, cyberware slots and tiers, operating systems.
+This repository previously contained JSON data files for Cyberpunk 2077 weapons and cyberware.
 
 ## Data Files
 
-| File | Description |
-|------|-------------|
-| `weapons.json` | All iconic weapons with damage, stats, and locations |
-| `cyberware.json` | Cyberware slots, tiers, and effects |
+The `weapons.json` and `cyberware.json` files have been removed due to inaccurate or unverifiable data.
+
+For complete and up-to-date Cyberpunk 2077 information, including weapon locations, build guides, and mission walkthroughs, please visit the official guide site.
 
 ## Quick Links
 
 - **[Cyberpunk 2077 Guide](https://cyberpunk2077guide.com)** — Full walkthroughs, build guides, boss strategies, and mission tips
-
-## Usage
-
-```python
-import json
-with open('weapons.json') as f:
-    weapons = json.load(f)
-smgs = [w for w in weapons if w['type'] == 'SMG']
-best_sm = max(smgs, key=lambda w: w['dps'])
-print(f"Best SMG: {best_sm['name']} (DPS: {best_sm['dps']})")
-```
 
 ---
 
